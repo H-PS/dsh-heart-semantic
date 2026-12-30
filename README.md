@@ -29,3 +29,9 @@ python3 -B -m unittest -q s90_integrated.test_contract s90_integrated.test_basel
 ## 公开版额外脱敏说明
 - 为防盲测/评测标签泄露，`s90_lanes/eval/data/`（train/dev/CAL）保留了输入句子 `turns` 供句式与接口结构参考，但**已移除所有 `gold` 标准答案标签字段**；封存盲测集 `HOLDOUT` 目录、第三方 `source/` 原始包、历史 `reports/` 报告及含 gold 的 fixtures 均未包含；
 - 本地跑纯契约/单元测试（不依赖 gold 标签的模块）可直接 `python3 -B -m unittest`；依赖 gold 标签或封存基线字节校验的测试需在完整内部环境运行。
+
+## License / 许可证
+
+The original software source code and original software documentation in this public snapshot for which H-PS holds the rights are licensed under the [MIT License](LICENSE). This grant does not extend to third-party code or material, imported baseline `baselines/s89_b/` (see its `VENDOR.md` and `PROVENANCE.json`), datasets, dialogue corpora, evaluation fixtures/labels, model weights/artifacts, or other material with separate or unverified provenance. Those materials remain subject to their own rights and licenses; no additional redistribution rights are granted by this repository. The private HEART repository and omitted materials are not included in this grant.
+
+MIT 许可证仅适用于 H-PS 有权授权的本公开快照原创软件代码及其原创软件文档。第三方材料、导入基线、数据与评测夹具、模型权重及其他来源未核实的材料不在此次授权范围；保留其原有权利和许可。私有 HEART 主仓库及未上传内容不属于本次授权。
