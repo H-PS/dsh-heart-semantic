@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HEART events v1 — output per dialogue; input at #/$defs/input",
+  "type": "object",
+  "required": ["schema", "events", "candidates", "entities", "triples"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "heart.events.v1"},
+    "events": {"type": "array", "items": {"$ref": "#/$defs/event"}},
+    "candidates": {"type": "array", "items": {"$ref": "#/$defs/candidate"}},
+    "entities": {"type": "array", "items": {"$ref": "#/$defs/mention"}},
+    "triples": {"type": "array", "items": {"$ref": "#/$defs/triple"}}
+  },
+  "$defs": {
+    "input": {
+      "type": "object", "required": ["turns"],
+      "properties": {
+        "turns": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "required": ["speaker", "text"],
+            "properties": {
+              "speaker": {"type": "string", "pattern": "\\S"},
+              "text": {"type": "string", "pattern": "\\S"}
+            }
+          }
+        }
+      }
+    },
+    "span": {
+      "description": "[zero-based turn, inclusive UTF-16 start, exclusive UTF-16 end] in original input",
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "items": {"type": "integer", "minimum": 0}
+    },
+    "score": {"type": "number", "minimum": 0, "maximum": 1},
+    "event": {
+      "type": "object", "additionalProperties": false,
+      "required": ["predicate", "lemma", "kind", "implicit", "roles", "origins", "speaker", "source_span", "relation", "confidence", "memory_eligible", "unresolved", "negated", "quoted", "hypothetical", "factuality", "source"],
+      "properties": {
+        "predicate": {"$ref": "#/$defs/span"},
+        "lemma": {"type": "string", "minLength": 1},
+        "kind": {"enum": ["action", "motion", "feeling", "mental", "condition", "weather", "open"]},
+        "implicit": {"type": "boolean"},
+        "roles": {
+          "type": "object", "propertyNames": {"enum": ["actor", "theme", "experiencer", "time", "result"]},
+          "additionalProperties": {"$ref": "#/$defs/span"}
+        },
+        "origins": {
+          "type": "object", "propertyNames": {"enum": ["actor", "theme", "experiencer"]},
+          "additionalProperties": {"enum": ["local", "pronoun", "carry"]}
+        },
+        "speaker": {"type": "string", "minLength": 1},
+        "source_span": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/span"}]},
+        "relation": {
+          "oneOf": [
+            {"type": "null"},
+            {
+              "type": "object", "required": ["type", "target"], "additionalProperties": false,
+              "properties": {
+                "type": {"enum": ["corrects", "inherits", "conditional_on", "caused_by", "follows", "continues"]},
+                "target": {"$ref": "#/$defs/span"}
+              }
+            }
+          ]
+        },
+        "confidence": {"$ref": "#/$defs/score"},
+        "memory_eligible": {"type": "boolean"},
+        "unresolved": {"type": "boolean"},
+        "negated": {"type": "boolean"},
+        "quoted": {"type": "boolean"},
+        "hypothetical": {"type": "boolean"},
+        "factuality": {"enum": ["asserted", "not_asserted", "possible", "unknown"]},
+        "source": {"enum": ["speaker", "reported"]}
+      },
+      "allOf": [{
+        "if": {"properties": {"memory_eligible": {"const": true}}},
+        "then": {"properties": {
+          "negated": {"const": false}, "quoted": {"const": false}, "hypothetical": {"const": false},
+          "implicit": {"const": false}, "unresolved": {"const": false}, "factuality": {"const": "asserted"},
+          "source": {"const": "speaker"}
+        }}
+      }]
+    },
+    "candidate": {
+      "type": "object", "required": ["predicate", "evidence"], "additionalProperties": false,
+      "properties": {
+        "predicate": {"$ref": "#/$defs/span"},
+        "evidence": {"type": "array", "minItems": 1, "uniqueItems": true,
+          "items": {"enum": ["argument", "aspect", "modifier", "lex", "echo", "head", "tail"]}}
+      }
+    },
+    "mention": {
+      "type": "object", "required": ["id", "text", "kind", "span"], "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string"}, "text": {"type": "string"}, "kind": {"enum": ["person", "thing"]},
+        "span": {"$ref": "#/$defs/span"}
+      }
+    },
+    "triple": {
+      "type": "object", "required": ["predicate", "role", "span", "confidence"], "additionalProperties": false,
+      "properties": {
+        "predicate": {"$ref": "#/$defs/span"}, "role": {"enum": ["actor", "theme"]},
+        "span": {"$ref": "#/$defs/span"}, "confidence": {"$ref": "#/$defs/score"}
+      }
+    }
+  }
+}

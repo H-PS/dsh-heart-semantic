@@ -1,0 +1,19 @@
+concert chat A:小禾去听演出了。 B:她昨晚很激动吧？ | 激动 - - e=0:小禾 t=昨晚 f=u
+archive chat A:我弟整理了一摞信。 A:又把它锁起来了。 | 锁起来 0:我弟 0:一摞信
+gardening chat A:老赵种了薄荷。 B:他今天浇水了。 | 浇水 0:老赵 - t=今天
+fishing chat A:阿宁钓了条鱼。 A:回家就把鱼煮了。 | 回家 0:阿宁 - | 煮 0:阿宁 鱼
+package chat A:老秦收到新水壶。 B:没拆吧？ | 拆 0:老秦 0:新水壶 f=n
+contest chat A:小棋赢了。 B:据说她还拿到了奖杯。 | 拿到 0:小棋 奖杯 f=q
+relocate chat A:小雪最近怎么样？ B:要是她搬家，我也搬家。 | 搬家#1 0:小雪 - f=h | 搬家#2 我 - f=h
+headache chat A:我头痛。 B:我也一样。 | 一样 - - e=我 i=头痛
+correction chat A:你说小祝订了蛋糕？ B:不对，是阿乔订的。 | 订 阿乔 0:蛋糕
+traffic chat A:阿喜堵车了。 A:另说一件事，今天下雨了。 | 下雨 - - t=今天
+paint task A:我的画架在那边。 B:帮我把画架搬走吧。 | 搬走 - 画架 f=u
+survey task A:两个文件都在。 B:你先打开文件，再检查一遍。 | 打开 你 文件 f=u | 检查 你 文件 f=u
+return qa A:快递退回去了没有？ B:我昨天退回去了。 | 退回去 我 0:快递 t=昨天
+stove qa A:老罗修过煤气灶。 B:它又坏了？ | 坏 - 0:煤气灶 f=u
+visit memory A:阿福养了小猫。 B:哦。 A:嗯。 B:说到阿福。 A:他昨天带小猫看病了。 | 带 3:阿福 小猫 t=昨天 | 看病 3:阿福 -
+rumour chat A:小迪在哪儿？ B:同事说小迪请假了。 | 请假 小迪 - f=q
+pair chat A:小兔和小熊都来了。 B:她走了。 | 走 - -
+thanks chat A:慢慢来。 B:好嘞，谢谢！
+map chat A:你说哪儿？ B:就以前那边呀。

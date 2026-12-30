@@ -1,0 +1,2193 @@
+[
+  {
+    "id": "pronoun-01",
+    "label": "object_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我买了花瓶。"
+      },
+      {
+        "speaker": "u",
+        "text": "我把它放在桌上。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "买",
+        "arguments": {
+          "actor": "我",
+          "theme": "花瓶"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "放",
+        "arguments": {
+          "actor": "我",
+          "theme": "它"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "pronoun-02",
+    "label": "object_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我捡到一把伞。"
+      },
+      {
+        "speaker": "u",
+        "text": "后来我把它还给失主。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "捡到",
+        "arguments": {
+          "actor": "我",
+          "theme": "一把伞"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "还",
+        "arguments": {
+          "actor": "我",
+          "theme": "它"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "pronoun-03",
+    "label": "object_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我买了一本书。"
+      },
+      {
+        "speaker": "u",
+        "text": "它放在包里。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "买",
+        "arguments": {
+          "actor": "我",
+          "theme": "一本书"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "放",
+        "arguments": {
+          "theme": "它"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "pronoun-04",
+    "label": "object_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我修好了电脑。"
+      },
+      {
+        "speaker": "u",
+        "text": "这个现在能用了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "修好",
+        "arguments": {
+          "actor": "我",
+          "theme": "电脑"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "用",
+        "arguments": {
+          "theme": "这个"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "pronoun-05",
+    "label": "object_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我收到一个包裹。"
+      },
+      {
+        "speaker": "u",
+        "text": "那件东西已经拆开了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "收到",
+        "arguments": {
+          "actor": "我",
+          "theme": "一个包裹"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "拆开",
+        "arguments": {
+          "theme": "那件东西"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "pronoun-06",
+    "label": "object_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我保存了照片。"
+      },
+      {
+        "speaker": "u",
+        "text": "它后来丢了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "保存",
+        "arguments": {
+          "actor": "我",
+          "theme": "照片"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "丢",
+        "arguments": {
+          "theme": "它"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "pronoun-07",
+    "label": "object_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我订了酒店。"
+      },
+      {
+        "speaker": "u",
+        "text": "那个已经确认了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "订",
+        "arguments": {
+          "actor": "我",
+          "theme": "酒店"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "确认",
+        "arguments": {
+          "theme": "那个"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "pronoun-08",
+    "label": "object_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我买了票。"
+      },
+      {
+        "speaker": "u",
+        "text": "我把票放进抽屉。"
+      },
+      {
+        "speaker": "u",
+        "text": "它找不到了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "买",
+        "arguments": {
+          "actor": "我",
+          "theme": "票"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "放",
+        "arguments": {
+          "actor": "我",
+          "theme": "票"
+        }
+      },
+      {
+        "id": "e2",
+        "turn": 2,
+        "predicate": "找不到",
+        "arguments": {
+          "theme": "它"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e2",
+        "role": "theme",
+        "to": "e1:theme"
+      }
+    ]
+  },
+  {
+    "id": "person-01",
+    "label": "person_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小王来找我。"
+      },
+      {
+        "speaker": "u",
+        "text": "他后来发了消息。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "找",
+        "arguments": {
+          "actor": "小王",
+          "recipient": "我"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "发",
+        "arguments": {
+          "actor": "他",
+          "theme": "消息"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:actor"
+      }
+    ]
+  },
+  {
+    "id": "person-02",
+    "label": "person_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小李帮我搬家。"
+      },
+      {
+        "speaker": "u",
+        "text": "她明天还会来。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "帮",
+        "arguments": {
+          "actor": "小李",
+          "recipient": "我"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "来",
+        "arguments": {
+          "actor": "她"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:actor"
+      }
+    ]
+  },
+  {
+    "id": "person-03",
+    "label": "person_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我和老陈吃饭。"
+      },
+      {
+        "speaker": "u",
+        "text": "他请了客。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "吃饭",
+        "arguments": {
+          "actor": "我",
+          "recipient": "老陈"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "请",
+        "arguments": {
+          "actor": "他"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:recipient"
+      }
+    ]
+  },
+  {
+    "id": "person-04",
+    "label": "person_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小赵给我打电话。"
+      },
+      {
+        "speaker": "u",
+        "text": "他问了时间。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "打电话",
+        "arguments": {
+          "actor": "小赵",
+          "recipient": "我"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "问",
+        "arguments": {
+          "actor": "他",
+          "theme": "时间"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:actor"
+      }
+    ]
+  },
+  {
+    "id": "person-05",
+    "label": "person_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小周和我讨论项目。"
+      },
+      {
+        "speaker": "u",
+        "text": "他提出了新方案。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "讨论",
+        "arguments": {
+          "actor": "小周",
+          "theme": "项目"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "提出",
+        "arguments": {
+          "actor": "他",
+          "theme": "新方案"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:actor"
+      }
+    ]
+  },
+  {
+    "id": "person-06",
+    "label": "person_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我见过小陈。"
+      },
+      {
+        "speaker": "u",
+        "text": "对方记得我。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "见过",
+        "arguments": {
+          "actor": "我",
+          "theme": "小陈"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "记得",
+        "arguments": {
+          "experiencer": "对方",
+          "theme": "我"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "experiencer",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "person-07",
+    "label": "person_pronoun",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我认识小吴。"
+      },
+      {
+        "speaker": "u",
+        "text": "她住在附近。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "认识",
+        "arguments": {
+          "actor": "我",
+          "theme": "小吴"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "住",
+        "arguments": {
+          "actor": "她",
+          "location": "附近"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "alias-01",
+    "label": "alias",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我叫王宁，大家也叫我小宁。"
+      },
+      {
+        "speaker": "u",
+        "text": "小宁今天开会。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "叫",
+        "arguments": {
+          "actor": "王宁"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "开会",
+        "arguments": {
+          "actor": "小宁"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:actor"
+      }
+    ]
+  },
+  {
+    "id": "alias-02",
+    "label": "alias",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "陈明的昵称是阿明。"
+      },
+      {
+        "speaker": "u",
+        "text": "阿明帮了我。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "昵称",
+        "arguments": {
+          "actor": "陈明"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "帮",
+        "arguments": {
+          "actor": "阿明",
+          "recipient": "我"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:actor"
+      }
+    ]
+  },
+  {
+    "id": "alias-03",
+    "label": "alias",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "林芳又叫小芳。"
+      },
+      {
+        "speaker": "u",
+        "text": "小芳发来照片。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "叫",
+        "arguments": {
+          "actor": "林芳"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "发来",
+        "arguments": {
+          "actor": "小芳",
+          "theme": "照片"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:actor"
+      }
+    ]
+  },
+  {
+    "id": "alias-04",
+    "label": "alias",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我叫阿杰。"
+      },
+      {
+        "speaker": "u",
+        "text": "叫我杰哥也行。"
+      },
+      {
+        "speaker": "u",
+        "text": "杰哥要出门。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "叫",
+        "arguments": {
+          "actor": "阿杰"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 2,
+        "predicate": "出门",
+        "arguments": {
+          "actor": "杰哥"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:actor"
+      }
+    ]
+  },
+  {
+    "id": "alias-05",
+    "label": "alias",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "赵敏，昵称是小敏。"
+      },
+      {
+        "speaker": "u",
+        "text": "她提醒了小敏。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "昵称",
+        "arguments": {
+          "actor": "赵敏"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "提醒",
+        "arguments": {
+          "actor": "她",
+          "recipient": "小敏"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:actor"
+      }
+    ]
+  },
+  {
+    "id": "zero-01",
+    "label": "zero_anaphora",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我买了咖啡。"
+      },
+      {
+        "speaker": "u",
+        "text": "放在桌上了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "买",
+        "arguments": {
+          "actor": "我",
+          "theme": "咖啡"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "放",
+        "arguments": {
+          "theme": {
+            "zero": true
+          },
+          "location": "桌上"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "zero-02",
+    "label": "zero_anaphora",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小周寄来文件。"
+      },
+      {
+        "speaker": "u",
+        "text": "已经签收了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "寄来",
+        "arguments": {
+          "actor": "小周",
+          "theme": "文件"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "签收",
+        "arguments": {
+          "theme": {
+            "zero": true
+          }
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "zero-03",
+    "label": "zero_anaphora",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我预订了餐厅。"
+      },
+      {
+        "speaker": "u",
+        "text": "晚上去那里吃饭。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "预订",
+        "arguments": {
+          "actor": "我",
+          "theme": "餐厅"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "吃饭",
+        "arguments": {
+          "actor": {
+            "zero": true
+          },
+          "location": {
+            "zero": true
+          }
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "location",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "zero-04",
+    "label": "zero_anaphora",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我提交了申请。"
+      },
+      {
+        "speaker": "u",
+        "text": "审核通过了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "提交",
+        "arguments": {
+          "actor": "我",
+          "theme": "申请"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "通过",
+        "arguments": {
+          "theme": {
+            "zero": true
+          }
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "zero-05",
+    "label": "zero_anaphora",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小林修了自行车。"
+      },
+      {
+        "speaker": "u",
+        "text": "下午又骑走了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "修",
+        "arguments": {
+          "actor": "小林",
+          "theme": "自行车"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "骑走",
+        "arguments": {
+          "actor": {
+            "zero": true
+          },
+          "theme": {
+            "zero": true
+          }
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "topic-01",
+    "label": "topic_switch",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我买了相机。"
+      },
+      {
+        "speaker": "u",
+        "text": "对了，明天要交报告。"
+      },
+      {
+        "speaker": "u",
+        "text": "说回相机，它已经充满电了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "买",
+        "arguments": {
+          "actor": "我",
+          "theme": "相机"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "交",
+        "arguments": {
+          "actor": {
+            "zero": true
+          },
+          "theme": "报告"
+        }
+      },
+      {
+        "id": "e2",
+        "turn": 2,
+        "predicate": "充满",
+        "arguments": {
+          "theme": "它"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e2",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "topic-02",
+    "label": "topic_switch",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小陈借了我的书。"
+      },
+      {
+        "speaker": "u",
+        "text": "另外，小李要搬家。"
+      },
+      {
+        "speaker": "u",
+        "text": "回到书，小陈还没还。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "借",
+        "arguments": {
+          "actor": "小陈",
+          "theme": "书"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "搬家",
+        "arguments": {
+          "actor": "小李"
+        }
+      },
+      {
+        "id": "e2",
+        "turn": 2,
+        "predicate": "还",
+        "arguments": {
+          "actor": "小陈",
+          "theme": "书"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e2",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "topic-03",
+    "label": "topic_switch",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我在准备旅行。"
+      },
+      {
+        "speaker": "u",
+        "text": "顺便说，猫今天没吃饭。"
+      },
+      {
+        "speaker": "u",
+        "text": "继续说旅行，我已经订票。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "准备",
+        "arguments": {
+          "actor": "我",
+          "theme": "旅行"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "吃饭",
+        "arguments": {
+          "theme": "猫"
+        }
+      },
+      {
+        "id": "e2",
+        "turn": 2,
+        "predicate": "订票",
+        "arguments": {
+          "actor": "我",
+          "theme": "旅行"
+        }
+      }
+    ],
+    "expected_bindings": []
+  },
+  {
+    "id": "topic-04",
+    "label": "topic_switch",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我修好了门。"
+      },
+      {
+        "speaker": "u",
+        "text": "对了，水管也漏了。"
+      },
+      {
+        "speaker": "u",
+        "text": "说回门，它现在很牢。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "修好",
+        "arguments": {
+          "actor": "我",
+          "theme": "门"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "漏",
+        "arguments": {
+          "theme": "水管"
+        }
+      },
+      {
+        "id": "e2",
+        "turn": 2,
+        "predicate": "牢",
+        "arguments": {
+          "theme": "它"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e2",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "topic-05",
+    "label": "topic_switch",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我约了医生。"
+      },
+      {
+        "speaker": "u",
+        "text": "换个话题，房租涨了。"
+      },
+      {
+        "speaker": "u",
+        "text": "回到医生，我已经改期。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "约",
+        "arguments": {
+          "actor": "我",
+          "theme": "医生"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "涨",
+        "arguments": {
+          "theme": "房租"
+        }
+      },
+      {
+        "id": "e2",
+        "turn": 2,
+        "predicate": "改期",
+        "arguments": {
+          "actor": "我",
+          "theme": "医生"
+        }
+      }
+    ],
+    "expected_bindings": []
+  },
+  {
+    "id": "topic-06",
+    "label": "topic_switch",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小王寄了包裹。"
+      },
+      {
+        "speaker": "u",
+        "text": "另外小李买了票。"
+      },
+      {
+        "speaker": "u",
+        "text": "说回包裹，它还在路上。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "寄",
+        "arguments": {
+          "actor": "小王",
+          "theme": "包裹"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "买",
+        "arguments": {
+          "actor": "小李",
+          "theme": "票"
+        }
+      },
+      {
+        "id": "e2",
+        "turn": 2,
+        "predicate": "在路上",
+        "arguments": {
+          "theme": "它"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e2",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "topic-07",
+    "label": "topic_switch",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我保存了合同。"
+      },
+      {
+        "speaker": "u",
+        "text": "对了，会议改到周五。"
+      },
+      {
+        "speaker": "u",
+        "text": "合同也找到了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "保存",
+        "arguments": {
+          "actor": "我",
+          "theme": "合同"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "改",
+        "arguments": {
+          "theme": "会议",
+          "time": "周五"
+        }
+      },
+      {
+        "id": "e2",
+        "turn": 2,
+        "predicate": "找到",
+        "arguments": {
+          "actor": {
+            "zero": true
+          },
+          "theme": "合同"
+        }
+      }
+    ],
+    "expected_bindings": []
+  },
+  {
+    "id": "interference-01",
+    "label": "interference",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我买了花。"
+      },
+      {
+        "speaker": "a",
+        "text": "你喜欢红色吗？"
+      },
+      {
+        "speaker": "u",
+        "text": "喜欢，我把它放在窗边。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "买",
+        "arguments": {
+          "actor": "我",
+          "theme": "花"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 2,
+        "predicate": "放",
+        "arguments": {
+          "actor": "我",
+          "theme": "它",
+          "location": "窗边"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "interference-02",
+    "label": "interference",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小王给我发了文件。"
+      },
+      {
+        "speaker": "a",
+        "text": "要不要喝水？"
+      },
+      {
+        "speaker": "u",
+        "text": "他还没发第二份。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "发",
+        "arguments": {
+          "actor": "小王",
+          "recipient": "我",
+          "theme": "文件"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 2,
+        "predicate": "发",
+        "arguments": {
+          "actor": "他",
+          "theme": "第二份"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:actor"
+      }
+    ]
+  },
+  {
+    "id": "interference-03",
+    "label": "interference",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我把钥匙放在包里。"
+      },
+      {
+        "speaker": "a",
+        "text": "你现在方便吗？"
+      },
+      {
+        "speaker": "u",
+        "text": "不太方便，它还在包里。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "放",
+        "arguments": {
+          "actor": "我",
+          "theme": "钥匙",
+          "location": "包里"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 2,
+        "predicate": "在",
+        "arguments": {
+          "theme": "它",
+          "location": "包里"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "interference-04",
+    "label": "interference",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小李修好了车。"
+      },
+      {
+        "speaker": "a",
+        "text": "这周天气怎样？"
+      },
+      {
+        "speaker": "u",
+        "text": "他把车开走了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "修好",
+        "arguments": {
+          "actor": "小李",
+          "theme": "车"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 2,
+        "predicate": "开走",
+        "arguments": {
+          "actor": "他",
+          "theme": "车"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "actor",
+        "to": "e0:actor"
+      }
+    ]
+  },
+  {
+    "id": "interference-05",
+    "label": "interference",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我订了机票。"
+      },
+      {
+        "speaker": "a",
+        "text": "需要我提醒你吗？"
+      },
+      {
+        "speaker": "u",
+        "text": "不用，它已经出票。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "订",
+        "arguments": {
+          "actor": "我",
+          "theme": "机票"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 2,
+        "predicate": "出票",
+        "arguments": {
+          "theme": "它"
+        }
+      }
+    ],
+    "expected_bindings": [
+      {
+        "event": "e1",
+        "role": "theme",
+        "to": "e0:theme"
+      }
+    ]
+  },
+  {
+    "id": "correction-01",
+    "label": "correction",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我今天去北京。"
+      },
+      {
+        "speaker": "u",
+        "text": "我说的是昨天不是今天，我去上海。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "去",
+        "arguments": {
+          "actor": "我",
+          "location": "北京"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "去",
+        "arguments": {
+          "actor": "我",
+          "location": "上海"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "not_asserted",
+      "e1": "asserted"
+    },
+    "expected_revision": [
+      {
+        "event": "e1",
+        "of": "e0"
+      }
+    ]
+  },
+  {
+    "id": "correction-02",
+    "label": "correction",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小王周一来。"
+      },
+      {
+        "speaker": "u",
+        "text": "更正，是周二来。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "来",
+        "arguments": {
+          "actor": "小王",
+          "time": "周一"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "来",
+        "arguments": {
+          "actor": {
+            "zero": true
+          },
+          "time": "周二"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "not_asserted",
+      "e1": "asserted"
+    },
+    "expected_revision": [
+      {
+        "event": "e1",
+        "of": "e0"
+      }
+    ]
+  },
+  {
+    "id": "correction-03",
+    "label": "correction",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我把文件给了小李。"
+      },
+      {
+        "speaker": "u",
+        "text": "纠正，是给小赵。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "给",
+        "arguments": {
+          "actor": "我",
+          "theme": "文件",
+          "recipient": "小李"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "给",
+        "arguments": {
+          "actor": {
+            "zero": true
+          },
+          "theme": {
+            "zero": true
+          },
+          "recipient": "小赵"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "not_asserted",
+      "e1": "asserted"
+    },
+    "expected_revision": [
+      {
+        "event": "e1",
+        "of": "e0"
+      }
+    ]
+  },
+  {
+    "id": "correction-04",
+    "label": "correction",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "会议在三楼。"
+      },
+      {
+        "speaker": "u",
+        "text": "我说的是四楼，不是三楼。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "在",
+        "arguments": {
+          "theme": "会议",
+          "location": "三楼"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "是",
+        "arguments": {
+          "theme": {
+            "zero": true
+          },
+          "location": "四楼"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "not_asserted",
+      "e1": "asserted"
+    },
+    "expected_revision": [
+      {
+        "event": "e1",
+        "of": "e0"
+      }
+    ]
+  },
+  {
+    "id": "correction-05",
+    "label": "correction",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小李买了蓝色的包。"
+      },
+      {
+        "speaker": "u",
+        "text": "不是蓝色，是黑色的包。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "买",
+        "arguments": {
+          "actor": "小李",
+          "theme": "包"
+        }
+      },
+      {
+        "id": "e1",
+        "turn": 1,
+        "predicate": "是",
+        "arguments": {
+          "actor": {
+            "zero": true
+          },
+          "theme": "包"
+        },
+        "predicate_occurrence": 1
+      }
+    ],
+    "expected_status": {
+      "e0": "not_asserted",
+      "e1": "asserted"
+    },
+    "expected_revision": [
+      {
+        "event": "e1",
+        "of": "e0"
+      }
+    ]
+  },
+  {
+    "id": "cancel-01",
+    "label": "cancel",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我明天去公园。"
+      },
+      {
+        "speaker": "u",
+        "text": "算了不去了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "去",
+        "arguments": {
+          "actor": "我",
+          "location": "公园"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "rejected"
+    }
+  },
+  {
+    "id": "cancel-02",
+    "label": "cancel",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我准备今晚做饭。"
+      },
+      {
+        "speaker": "u",
+        "text": "不用了，取消。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "做饭",
+        "arguments": {
+          "actor": "我",
+          "time": "今晚"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "rejected"
+    }
+  },
+  {
+    "id": "cancel-03",
+    "label": "cancel",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小陈要来参加聚会。"
+      },
+      {
+        "speaker": "u",
+        "text": "这个安排作废。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "来",
+        "arguments": {
+          "actor": "小陈",
+          "theme": "聚会"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "rejected"
+    }
+  },
+  {
+    "id": "cancel-04",
+    "label": "cancel",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我打算买新手机。"
+      },
+      {
+        "speaker": "u",
+        "text": "撤销这个计划。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "买",
+        "arguments": {
+          "actor": "我",
+          "theme": "新手机"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "rejected"
+    }
+  },
+  {
+    "id": "source-01",
+    "label": "reported",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "他说他昨天病了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "病",
+        "arguments": {
+          "experiencer": "他"
+        }
+      }
+    ],
+    "expected_source": {
+      "e0": "reported"
+    },
+    "memory_eligible": {
+      "e0": false
+    }
+  },
+  {
+    "id": "source-02",
+    "label": "reported",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "听说小王搬家了。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "搬家",
+        "arguments": {
+          "actor": "小王"
+        }
+      }
+    ],
+    "expected_source": {
+      "e0": "reported"
+    },
+    "memory_eligible": {
+      "e0": false
+    }
+  },
+  {
+    "id": "source-03",
+    "label": "hypothetical",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "如果我明天有空，就去公园。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "去",
+        "arguments": {
+          "actor": "我",
+          "location": "公园"
+        }
+      }
+    ],
+    "expected_source": {
+      "e0": "hypothetical"
+    },
+    "memory_eligible": {
+      "e0": false
+    }
+  },
+  {
+    "id": "source-04",
+    "label": "hypothetical",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "要是小李来，我们就开始。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "来",
+        "arguments": {
+          "actor": "小李"
+        }
+      }
+    ],
+    "expected_source": {
+      "e0": "hypothetical"
+    },
+    "memory_eligible": {
+      "e0": false
+    }
+  },
+  {
+    "id": "negation-01",
+    "label": "negation",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我没买票。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "买",
+        "arguments": {
+          "actor": "我",
+          "theme": "票"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "not_asserted"
+    }
+  },
+  {
+    "id": "negation-02",
+    "label": "negation",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我不去北京。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "去",
+        "arguments": {
+          "actor": "我",
+          "location": "北京"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "not_asserted"
+    }
+  },
+  {
+    "id": "negation-03",
+    "label": "negation",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "小王没有来。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "来",
+        "arguments": {
+          "actor": "小王"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "not_asserted"
+    }
+  },
+  {
+    "id": "negation-04",
+    "label": "negation",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "这不是我的包。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "是",
+        "arguments": {
+          "theme": "包"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "not_asserted"
+    }
+  },
+  {
+    "id": "negation-05",
+    "label": "negation",
+    "turns": [
+      {
+        "speaker": "u",
+        "text": "我从没见过小李。"
+      }
+    ],
+    "events": [
+      {
+        "id": "e0",
+        "turn": 0,
+        "predicate": "见过",
+        "arguments": {
+          "actor": "我",
+          "theme": "小李"
+        }
+      }
+    ],
+    "expected_status": {
+      "e0": "not_asserted"
+    }
+  }
+]

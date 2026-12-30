@@ -1,0 +1,46 @@
+{
+  "version": "pred89.v1",
+  "dataset": {
+    "rows": 200,
+    "turns": 510,
+    "gold_predicate_slots": 405,
+    "empty_turns": 135,
+    "multi_event_turns": 30
+  },
+  "candidate_pool": {
+    "max_span_len": 6,
+    "total_candidates": 11105,
+    "avg_candidates_per_turn": 21.7745,
+    "gold_pool_hits": 405,
+    "gold_predicate_slots": 405
+  },
+  "families": {
+    "count": 80,
+    "folds": 5
+  },
+  "family_holdout": {
+    "top1_hits": 212,
+    "top5_hits": 332,
+    "top10_hits": 380,
+    "top24_hits": 405,
+    "threshold": 0.25,
+    "selected_candidates": 321,
+    "true_positive": 143,
+    "precision": 0.445483,
+    "recall": 0.353086,
+    "f1": 0.393939,
+    "empty_turn_false_positive_turns": 20,
+    "empty_turn_candidates_selected": 23,
+    "multi_event_slots": 60,
+    "multi_event_slots_hit": 33,
+    "multi_event_any_hit_turns": 25,
+    "multi_event_all_hit_turns": 8
+  },
+  "full_fit": {
+    "l2": 1.0,
+    "iterations": 13,
+    "gate_iterations": 10,
+    "threshold": 0.25,
+    "train_candidates": 11105
+  }
+}

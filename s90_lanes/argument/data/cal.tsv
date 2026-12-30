@@ -1,0 +1,12 @@
+cakepan	准备好没？|爸爸用烤箱烤了面包。	烤@2 A actor=爸爸 instrument=烤箱 theme=面包
+bouquet	散场了？|她送老师一束花。	送 A actor=她 recipient=老师 theme=一束花
+street	好热闹。|路边停着几辆货车。	停着 A location=路边 theme=几辆货车
+beans	晚餐吃啥？|妈妈把黄豆磨成了豆浆。	磨 A actor=妈妈 theme=黄豆 result=豆浆
+awake	出什么事啦？|由于噪音，我昨晚没睡好。	睡好 N actor=我 time=昨晚 cause=噪音
+move	搬家还习惯吗？|弟弟很想念同学。	想念 A experiencer=弟弟 theme=同学
+violin	小陈学了小提琴。|她每天练习。	练习 A actor=0:小陈 time=每天 theme=0:小提琴
+apple	苹果呢？|被小李吃了。	吃 A actor=小李 theme=0:苹果
+lottery	🎁谁中了？|小叶在市集抽到一支笔。	抽到 A actor=小叶 location=市集 theme=一支笔
+library	咱们去图书馆。|我也去！	去 P actor=我 location=0:图书馆
+tv	你看过那部剧吗？|我不喜欢它。	喜欢 N experiencer=我 theme=0:那部剧
+arrive	等我一会儿。|如果小曹提前到了呢？	到 H actor=小曹

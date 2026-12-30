@@ -1,0 +1,50 @@
+{"id": "CAL-001", "family": "志愿排班", "domain": "task", "turns": [{"speaker": "A", "text": "我周末在校门口站岗。"}, {"speaker": "B", "text": "小蓝替你吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-002", "family": "志愿排班", "domain": "task", "turns": [{"speaker": "A", "text": "我周末在路口站岗。"}, {"speaker": "B", "text": "小许替你吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-003", "family": "志愿排班", "domain": "task", "turns": [{"speaker": "A", "text": "我周末在大厅站岗。"}, {"speaker": "B", "text": "小凡替你吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-004", "family": "志愿排班", "domain": "task", "turns": [{"speaker": "A", "text": "我周末在入口站岗。"}, {"speaker": "B", "text": "小阳替你吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-005", "family": "志愿排班", "domain": "task", "turns": [{"speaker": "A", "text": "我周末在围栏旁站岗。"}, {"speaker": "B", "text": "小余替你吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-006", "family": "乐器保养", "domain": "qa", "turns": [{"speaker": "A", "text": "吉他的弦断了？"}, {"speaker": "B", "text": "对，我用钳子剪断的。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-007", "family": "乐器保养", "domain": "qa", "turns": [{"speaker": "A", "text": "二胡的弦断了？"}, {"speaker": "B", "text": "对，我用剪刀剪断的。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-008", "family": "乐器保养", "domain": "qa", "turns": [{"speaker": "A", "text": "小提琴的弦断了？"}, {"speaker": "B", "text": "对，我用线剪剪断的。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-009", "family": "乐器保养", "domain": "qa", "turns": [{"speaker": "A", "text": "琵琶的弦断了？"}, {"speaker": "B", "text": "对，我用指甲剪剪断的。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-010", "family": "乐器保养", "domain": "qa", "turns": [{"speaker": "A", "text": "古筝的弦断了？"}, {"speaker": "B", "text": "对，我用斜口钳剪断的。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-011", "family": "代付水费", "domain": "daily", "turns": [{"speaker": "A", "text": "昨儿房东帮我交了水费。"}, {"speaker": "B", "text": "没吧，他说没交。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-012", "family": "代付水费", "domain": "daily", "turns": [{"speaker": "A", "text": "昨儿室友帮我交了水费。"}, {"speaker": "B", "text": "没吧，他说没交。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-013", "family": "代付水费", "domain": "daily", "turns": [{"speaker": "A", "text": "昨儿老姜帮我交了水费。"}, {"speaker": "B", "text": "没吧，他说没交。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-014", "family": "代付水费", "domain": "daily", "turns": [{"speaker": "A", "text": "昨儿大哥帮我交了水费。"}, {"speaker": "B", "text": "没吧，他说没交。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-015", "family": "代付水费", "domain": "daily", "turns": [{"speaker": "A", "text": "昨儿表弟帮我交了水费。"}, {"speaker": "B", "text": "没吧，他说没交。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-016", "family": "试吃过敏", "domain": "recall", "turns": [{"speaker": "A", "text": "上次吃芒果，我起疹子了。"}, {"speaker": "B", "text": "以后别碰了。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-017", "family": "试吃过敏", "domain": "recall", "turns": [{"speaker": "A", "text": "上次吃虾仁，我起疹子了。"}, {"speaker": "B", "text": "以后别碰了。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-018", "family": "试吃过敏", "domain": "recall", "turns": [{"speaker": "A", "text": "上次吃花生酱，我起疹子了。"}, {"speaker": "B", "text": "以后别碰了。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-019", "family": "试吃过敏", "domain": "recall", "turns": [{"speaker": "A", "text": "上次吃螃蟹，我起疹子了。"}, {"speaker": "B", "text": "以后别碰了。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-020", "family": "试吃过敏", "domain": "recall", "turns": [{"speaker": "A", "text": "上次吃腰果，我起疹子了。"}, {"speaker": "B", "text": "以后别碰了。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-021", "family": "车窗进水", "domain": "daily", "turns": [{"speaker": "A", "text": "万一老周没关窗，座椅就湿了。"}, {"speaker": "B", "text": "我去瞧瞧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-022", "family": "车窗进水", "domain": "daily", "turns": [{"speaker": "A", "text": "万一小鲁没关窗，座椅就湿了。"}, {"speaker": "B", "text": "我去瞧瞧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-023", "family": "车窗进水", "domain": "daily", "turns": [{"speaker": "A", "text": "万一大刘没关窗，座椅就湿了。"}, {"speaker": "B", "text": "我去瞧瞧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-024", "family": "车窗进水", "domain": "daily", "turns": [{"speaker": "A", "text": "万一师傅没关窗，座椅就湿了。"}, {"speaker": "B", "text": "我去瞧瞧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-025", "family": "车窗进水", "domain": "daily", "turns": [{"speaker": "A", "text": "万一小孙没关窗，座椅就湿了。"}, {"speaker": "B", "text": "我去瞧瞧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-026", "family": "补办证件", "domain": "qa", "turns": [{"speaker": "A", "text": "借书证过期多久了？"}, {"speaker": "B", "text": "两天。"}, {"speaker": "A", "text": "赶快去补办吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-027", "family": "补办证件", "domain": "qa", "turns": [{"speaker": "A", "text": "学生证过期多久了？"}, {"speaker": "B", "text": "一周。"}, {"speaker": "A", "text": "赶快去补办吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-028", "family": "补办证件", "domain": "qa", "turns": [{"speaker": "A", "text": "工作证过期多久了？"}, {"speaker": "B", "text": "三个月。"}, {"speaker": "A", "text": "赶快去补办吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-029", "family": "补办证件", "domain": "qa", "turns": [{"speaker": "A", "text": "门禁卡过期多久了？"}, {"speaker": "B", "text": "半年。"}, {"speaker": "A", "text": "赶快去补办吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-030", "family": "补办证件", "domain": "qa", "turns": [{"speaker": "A", "text": "会员卡过期多久了？"}, {"speaker": "B", "text": "一年。"}, {"speaker": "A", "text": "赶快去补办吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-031", "family": "打包行李", "domain": "task", "turns": [{"speaker": "A", "text": "背包太重了。"}, {"speaker": "B", "text": "我把电脑拿出来吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-032", "family": "打包行李", "domain": "task", "turns": [{"speaker": "A", "text": "箱子太重了。"}, {"speaker": "B", "text": "我把哑铃拿出来吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-033", "family": "打包行李", "domain": "task", "turns": [{"speaker": "A", "text": "行李袋太重了。"}, {"speaker": "B", "text": "我把鞋拿出来吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-034", "family": "打包行李", "domain": "task", "turns": [{"speaker": "A", "text": "拉杆箱太重了。"}, {"speaker": "B", "text": "我把厚书拿出来吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-035", "family": "打包行李", "domain": "task", "turns": [{"speaker": "A", "text": "旅行包太重了。"}, {"speaker": "B", "text": "我把水壶拿出来吧。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-036", "family": "奶奶教菜", "domain": "recall", "turns": [{"speaker": "A", "text": "小时候奶奶教我做馒头。"}, {"speaker": "B", "text": "现在还会吗？"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-037", "family": "奶奶教菜", "domain": "recall", "turns": [{"speaker": "A", "text": "小时候奶奶教我做米酒。"}, {"speaker": "B", "text": "现在还会吗？"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-038", "family": "奶奶教菜", "domain": "recall", "turns": [{"speaker": "A", "text": "小时候奶奶教我做豆浆。"}, {"speaker": "B", "text": "现在还会吗？"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-039", "family": "奶奶教菜", "domain": "recall", "turns": [{"speaker": "A", "text": "小时候奶奶教我做蛋卷。"}, {"speaker": "B", "text": "现在还会吗？"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-040", "family": "奶奶教菜", "domain": "recall", "turns": [{"speaker": "A", "text": "小时候奶奶教我做糖糕。"}, {"speaker": "B", "text": "现在还会吗？"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-041", "family": "乘船改线", "domain": "daily", "turns": [{"speaker": "A", "text": "船长说渡船今天改走内河。"}, {"speaker": "B", "text": "真巧，我刚买了票。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-042", "family": "乘船改线", "domain": "daily", "turns": [{"speaker": "A", "text": "老章说渡船今天改走东线。"}, {"speaker": "B", "text": "真巧，我刚买了票。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-043", "family": "乘船改线", "domain": "daily", "turns": [{"speaker": "A", "text": "检票员说渡船今天改走西线。"}, {"speaker": "B", "text": "真巧，我刚买了票。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-044", "family": "乘船改线", "domain": "daily", "turns": [{"speaker": "A", "text": "船员说渡船今天改走北线。"}, {"speaker": "B", "text": "真巧，我刚买了票。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-045", "family": "乘船改线", "domain": "daily", "turns": [{"speaker": "A", "text": "导游说渡船今天改走主航道。"}, {"speaker": "B", "text": "真巧，我刚买了票。"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-046", "family": "道别", "domain": "daily", "turns": [{"speaker": "A", "text": "晚安。"}, {"speaker": "B", "text": "好梦！"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-047", "family": "道别", "domain": "daily", "turns": [{"speaker": "A", "text": "拜拜。"}, {"speaker": "B", "text": "回见！"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-048", "family": "道别", "domain": "daily", "turns": [{"speaker": "A", "text": "再见。"}, {"speaker": "B", "text": "拜！"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-049", "family": "道别", "domain": "daily", "turns": [{"speaker": "A", "text": "回头见。"}, {"speaker": "B", "text": "好嘞！"}], "labels_note": "public_sanitized_labels_removed"}
+{"id": "CAL-050", "family": "道别", "domain": "daily", "turns": [{"speaker": "A", "text": "明儿见。"}, {"speaker": "B", "text": "嗯嗯！"}], "labels_note": "public_sanitized_labels_removed"}

@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "empty": 5,
+    "events": 445,
+    "families": 40,
+    "history": 240,
+    "hypothetical": 10,
+    "implicit": 15,
+    "long": 0,
+    "memory_eligible": 75,
+    "negated": 40,
+    "quoted": 20,
+    "roles": 945,
+    "samples": 200,
+    "turns": 510
+  },
+  "fit88": {
+    "features": 28,
+    "pairs": {
+      "guard_pairs": 882,
+      "guard_slots": 158,
+      "hist_pairs": 3490,
+      "hist_slots": 166,
+      "missing_hist_positive": 39
+    },
+    "slots": 650
+  },
+  "input_protocol": "raw A triples, actor and theme",
+  "inputs": {
+    "base": "9a8ed6154fe23b9c74ef07cc0ada7652974b205d72391229576bdaea57acf585",
+    "gold": "e262b7d0a010aad589bef05825e07ea41f3b5e7fc0ec9e7398fb4398e1281ce9",
+    "input": "03abe91143964bef06e6b817d42438a64dd86dee11ef527a5fdd45c639596d14"
+  },
+  "models": {
+    "fit88.json": "0073a12f9c233b3d284da074a6c19af0ab374926bea5318554795b4bd79bf528",
+    "link87.json": "731da5a0f89ca3e38fe11eb537a9ca8e36ed1dc66386c7c4074d4b9c0755896e",
+    "pred89/model.json": "7ec80b329ed29d0ad842189a4457973f4c446acc1d5f2af4ae28077c7e155af1"
+  },
+  "train_sha256": "9d577eecdd94c6c64d97dcc4ce9c0f1501ccc66361ce981daa41c9e9e7bb0c07"
+}

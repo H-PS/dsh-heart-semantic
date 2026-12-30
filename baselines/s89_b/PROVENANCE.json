@@ -1,0 +1,43 @@
+{
+  "source": "external-B",
+  "source_commit": "277113ba3903ecc25a921e8def5dca598d6593d5",
+  "import_policy": "necessary s89 source, models and synthetic data only",
+  "excluded": [
+    ".git",
+    "astra-run.log",
+    "astra-run.status",
+    "PROMPT.md",
+    "runs",
+    "results"
+  ],
+  "files": {
+    "README.md": "b941a2b4cc42bbab386d6588d80d0f9a3c7e4a0e022792e6382c77291b795ac5",
+    "VENDOR.md": "edc73ba8b4bfbeb5a96221d96e6ccb01ac3586c05acd30eb7051037a18b4a882",
+    "__init__.py": "30ef64527daca5e55065758b6a1135e63536a5aa2275a0a622b5ad1fc2ff10fa",
+    "audit.py": "410adb53c9bb12accb4ffe5ea43ad5ce05e9df127c4d995b332be0e0042e062d",
+    "bench.py": "8f6f59e7349b5211d3096a1f3e82665843caf5c7c3655559d08ac7ab42aee9ac",
+    "contract.json": "ff5ec4ffbd7f294ce5a8c9d4a3238b2b810eeff2f792650e9f191eee95f8da44",
+    "data/dev.txt": "a6de5db31594996f0b0710c6862589605f4f2e507c25a8f860e887aaeb663387",
+    "data/holdout.sha256": "fab5bf8295a1ea789c8ff96eca5690ce75e243d74eb7f8e3bec01b40aaa6cdf5",
+    "data/holdout.txt": "e93c97ec0565ebe2dfe5a13c671bb557c9ba580d131083152701e0a0fd2c15ac",
+    "data.py": "d5e70a0e5da773c16307c5cd7c731204764748e34f7b721b81a402c1c30d9691",
+    "diagnose.py": "7238748f3759c5de509f70cfe43ae00bb79d5b64c4d0fd56f4ef7f0971b034e9",
+    "engine.py": "c1c6394add67b3f8053d9018b0fa80d8851ea40a735c30143553dfe6cc1447e7",
+    "infer.py": "000bdd81817c47a4573e7d76d61118063b283c4c0f87d98d1d7172ef4b02b00f",
+    "lattice.py": "cbb1e140b4187762a144aeedd0c04c66576a3883c9b10e4c304bd341b54967cd",
+    "legacy.py": "fbcfda9c3d12708f20bac1d4a31d27110c3eaf1b11857f937494727433d9ffd9",
+    "lexicon.txt": "3679e90232c2afbdadb52b389b85261de169fa30248cc75bfbb1aaf3344bf288",
+    "memory.py": "35df959843bef171b7c655c8f28098765463d9f0152c6ce9a6c78d1d4f5fc14e",
+    "metrics.py": "57387dc4a22aa1aba7f1cc57dfe301e490ba822575a9894c3fb356abbd33d9b4",
+    "models/B.json": "43d057962c1c197e95cd1e9ce616d9065ccb8769488448e7a3c20e98888db78f",
+    "models/S87.json": "943095da8b0e20df68e01ec2f84ae89a132ce758bf3e83d7cc32ea5679e14870",
+    "models/S88.json": "a420f57d112374dc26fc0abda52bca0fbe187e56b4ee1994f169d78440592538",
+    "ranker.py": "ff66cad55a744c03bcfc4cc1ef9211fd9e18156953bb07c6c9af8ce492eae545",
+    "scope.py": "66aa580ea82c35784185f834b97a5ccdaf319380feafed8216538e5cf1b1f7fa",
+    "selected.txt": "c0cde77fa8fef97d476c10aad3d2d54fcc2f336140d073651c2dcccf1e379fd6",
+    "synthetic.py": "7ba5386123e805d837667067b098fd352772b5040c417b5b1399680cbe1fb1ac",
+    "test_s89.py": "06e0df0df7b0ddc487dec21cdc24b886347f9157843f27504984c5d5ca56da7e",
+    "train.py": "167c3d4be5d45dd1a76a3333a188b566a9105ac52672366f634c36cbd670915c",
+    "validate.py": "40b041f00abd4a92869e4a6d6183b57daead1976de46ef311676d00407ff1717"
+  }
+}

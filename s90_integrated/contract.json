@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HEART S90 common semantic contract",
+  "description": "Stage-0 adapter contract. Every span is in unchanged UTF-16 input coordinates.",
+  "type": "object",
+  "required": ["schema", "events", "candidates", "argument_candidates", "entities", "triples", "diagnostics"],
+  "properties": {
+    "schema": {"const": "heart.semantic.v1"},
+    "events": {"type": "array"},
+    "candidates": {"type": "array"},
+    "argument_candidates": {"type": "array"},
+    "entities": {"type": "array"},
+    "triples": {"type": "array"},
+    "diagnostics": {"type": "object"}
+  },
+  "additionalProperties": false
+}

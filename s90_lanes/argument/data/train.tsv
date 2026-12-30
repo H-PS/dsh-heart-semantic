@@ -1,0 +1,56 @@
+picnic	周日带什么？|我昨晚买了两袋橘子。	买 A actor=我 time=昨晚 theme=两袋橘子
+garden	刚才谁在院子里？|奶奶在花园浇花。	浇 A actor=奶奶 location=花园 theme=花@2
+print	你手上拿的什么？|小郭用打印机印了三份简历。	印@2 A actor=小郭 instrument=打印机 theme=三份简历
+timer	你咋没睡？|我刚才在卧室调了闹钟。	调 A actor=我 time=刚才 location=卧室 theme=闹钟
+folder	文件太乱了。|他把旧表格移到桌面。	移 A actor=他 theme=旧表格 location=桌面
+scarf	这围巾真好看。|阿姨去年送我一条红围巾。	送 A actor=阿姨 time=去年 recipient=我 theme=一条红围巾
+email	确认过时间吗？|她给同事发了邮件。	发 A actor=她 recipient=同事 theme=邮件
+directions	问到路了吗？|路人告诉我们近路。	告诉 A actor=路人 recipient=我们 theme=近路
+cookie	少了一盒。|饼干被弟弟吃了。	吃 A actor=弟弟 theme=饼干
+message	你来通知吧。|我让小丁通知家长。	让 A actor=我 recipient=小丁	通知 A actor=小丁 recipient=家长
+porch	找不到拖鞋。|门口放着两双布鞋。	放着 A location=门口 theme=两双布鞋
+roof	楼上怎么了？|屋顶上有一只猫。	有 A location=屋顶上 theme=一只猫
+train	怎么了？|我因为火车晚点很着急。	着急 A experiencer=我 cause=火车晚点
+quarrel	怎么还不说话？|因为吵架，小凤一直很难过。	难过 A experiencer=小凤 cause=吵架
+memory	看那家小店。|这些年我总是想念老朋友。	想念 A experiencer=我 theme=老朋友
+enjoy	新节目怎么样？|妈妈特别喜欢老电影。	喜欢 A experiencer=妈妈 theme=老电影
+snow	今天出发不？|由于下雪，车队取消了行程。	取消 A actor=车队 theme=行程 cause=下雪
+papercut	做手工啊？|我用剪刀把彩纸剪成五角星。	剪@2 A actor=我 instrument=剪刀 theme=彩纸 result=五角星
+pottery	那个碗呢？|小方把泥巴捏成了小碗。	捏 A actor=小方 theme=泥巴 result=小碗
+glass	听到动静没？|杯子被小猫碰得粉碎。	碰 A actor=小猫 theme=杯子 result=粉碎
+paint	这样搭吗？|我们把墙刷成白色。	刷 A actor=我们 theme=墙 result=白色
+cloud	想当面给吗？|我通过网盘把照片发给小许。	发 A actor=我 instrument=网盘 theme=照片 recipient=小许
+lunch	饭怎么解决？|我在楼下给爷爷买了饭。	买 A actor=我 location=楼下 recipient=爷爷 theme=饭
+delay	按时到了吗？|我没赶上早班车。	赶上 N actor=我 theme=早班车
+flight	行李托运了？|如果他明天带相机呢？	带 H actor=他 time=明天 theme=相机
+rumor	原话是什么？|她说：“我没看短信。”	看 QN actor=我 theme=短信
+lecture	要不要提前去？|老师今天上午在礼堂演讲。	演讲 A actor=老师 time=今天上午 location=礼堂
+machine	磕碰的声音？|师傅用扳手修水管。	修 A actor=师傅 instrument=扳手 theme=水管
+canoe	这段咋走？|小杨坐船去了对岸。	去 A actor=小杨 instrument=船 location=对岸
+snack	尝过没有？|😊我也很喜欢这块蛋糕！	喜欢 A experiencer=我 theme=这块蛋糕
+soil	说好帮忙的。|这片地我已经翻过了。	翻 A actor=我 theme=这片地
+drum	今晚吵不吵？|鼓我没有敲。	敲 N actor=我 theme=鼓
+bike	看到修车的了吗？|小武把单车推到了巷口。	推 A actor=小武 theme=单车 location=巷口
+repair	小池修了电扇。|他还换了插头。	换 A actor=0:小池 theme=插头
+parcel	姐姐寄来一个包裹。|我刚拆了它。	拆 A actor=我 theme=0:一个包裹
+coat	那件大衣呢？|我早就洗了。	洗 A actor=我 theme=0:那件大衣
+piano	小唐买了钢琴。|她很喜欢它。	喜欢 A experiencer=0:小唐 theme=0:钢琴
+coffee	我点了拿铁。|要糖吗？|不用，我已经喝完了。	喝完 A actor=我 theme=0:拿铁
+newspaper	爸爸订了报纸。|然后呢？|他每天读。	读 A actor=0:爸爸 time=每天 theme=0:报纸
+umbrella	老张找到了雨伞。|后来他把它还给门卫了。	还 A actor=0:老张 theme=0:雨伞 recipient=门卫
+duck	你说的玩具鸭呢？|小妹带走了。	带走 A actor=小妹 theme=0:玩具鸭
+booking	小兰预订了房间。|她昨天又取消了。	取消 A actor=0:小兰 time=昨天 theme=0:房间
+slice	冰箱里还有西瓜。|我拿水果刀切了它。	切 A actor=我 instrument=水果刀 theme=0:西瓜
+book	他借了漫画书。|我没看过。	看 N actor=我 theme=0:漫画书
+alarm	你看网上的提醒了吗？|我有点担心。	担心 A experiencer=我 theme=0:网上的提醒
+tired	你怎么啦？|我好累啊。	累 A experiencer=我
+photo	冰箱还空吗？|窗边摆着一台相机。	摆着 A location=窗边 theme=一台相机
+question	等会儿。|你要什么？	要 U actor=你
+market	中午去市场。|我也去。	去 P actor=我 location=0:市场
+mix	要用水吗？|我把果汁和牛奶混在一起。	混 A actor=我 theme=果汁和牛奶 result=一起
+class	报名吗？|我怕考试。	怕 A experiencer=我 theme=考试
+paintbrush	你用勺子干嘛？|我用它舀了点汤。	舀 A actor=我 instrument=0:勺子 theme=点汤
+tour	你见过导游吗？|我给她打了电话。	打 A actor=我 recipient=0:导游 theme=电话
+music	你在听歌？|我在客厅看书，妹妹在房间听音乐。	看 A actor=我 location=客厅 theme=书	听 A actor=妹妹 location=房间 theme=音乐
+nap	睡不着吗？|现在我想睡觉。	睡觉 P actor=我 time=现在
+silence	好久不见。|嗯。

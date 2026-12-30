@@ -1,0 +1,653 @@
+{
+  "failure_attribution": {
+    "basis": "reports/s90-stage0-four-arm.json:35-44 and s90_integrated/score.py:41-103",
+    "items": [
+      {
+        "cause": "谓词漏检",
+        "count": 0,
+        "denominator": 6,
+        "share": 0.0
+      },
+      {
+        "cause": "论元池外",
+        "count": 2,
+        "denominator": 12,
+        "share": 0.166667
+      },
+      {
+        "cause": "跨轮回指错误",
+        "count": 2,
+        "denominator": 5,
+        "share": 0.4
+      },
+      {
+        "cause": "事实性误判",
+        "count": 0,
+        "denominator": 6,
+        "share": 0.0
+      }
+    ],
+    "note": "失败类型可重叠，百分比各自使用该类型分母，不是加总占比。",
+    "scope": "S90-integrated stage-0 synthetic fixture, 3 rows, 12 gold roles"
+  },
+  "inventory": {
+    "allowed_roots": [
+      "joint88",
+      "joint89",
+      "pred89",
+      "strict86",
+      "s90_integrated",
+      "baselines/s89_b"
+    ],
+    "forbidden_roots_not_traversed": [
+      "source",
+      "checks"
+    ],
+    "python_files": [
+      "joint88/__init__.py",
+      "joint88/run.py",
+      "joint88/test_joint88.py",
+      "joint89/__init__.py",
+      "joint89/run.py",
+      "joint89/test_joint89.py",
+      "pred89/__init__.py",
+      "pred89/features.py",
+      "pred89/propose.py",
+      "pred89/test_pred89.py",
+      "pred89/train.py",
+      "strict86/evaluate_strict.py",
+      "strict86/gold.py",
+      "strict86/predict.py",
+      "strict86/test_strict86.py",
+      "strict86/train_strict.py",
+      "s90_integrated/__init__.py",
+      "s90_integrated/decoder.py",
+      "s90_integrated/run.py",
+      "s90_integrated/schema.py",
+      "s90_integrated/score.py",
+      "s90_integrated/test_contract.py",
+      "baselines/s89_b/__init__.py",
+      "baselines/s89_b/audit.py",
+      "baselines/s89_b/bench.py",
+      "baselines/s89_b/data.py",
+      "baselines/s89_b/diagnose.py",
+      "baselines/s89_b/engine.py",
+      "baselines/s89_b/infer.py",
+      "baselines/s89_b/lattice.py",
+      "baselines/s89_b/legacy.py",
+      "baselines/s89_b/memory.py",
+      "baselines/s89_b/metrics.py",
+      "baselines/s89_b/ranker.py",
+      "baselines/s89_b/scope.py",
+      "baselines/s89_b/synthetic.py",
+      "baselines/s89_b/test_s89.py",
+      "baselines/s89_b/train.py",
+      "baselines/s89_b/validate.py"
+    ]
+  },
+  "root": "/workspace/lanes/audit36",
+  "schema": "s90.audit36.v1",
+  "tasks": [
+    {
+      "algorithm_route": "envelope state machine with cancel/idempotency",
+      "dependencies": [],
+      "evidence": "S90-MERGE-REPORT.md:60; no sanitized adapter test",
+      "gap": "TG/QQ/DSH host and pre-send cancellation are unavailable",
+      "id": 1,
+      "name": "统一接入/打断",
+      "phase": "阶段4",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "scoped entity registry with alias and binding histories",
+      "dependencies": [
+        1
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no cross-channel test",
+      "gap": "cross-channel alias/identity evidence is absent",
+      "id": 2,
+      "name": "Identity",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "immutable message envelope with revision chain",
+      "dependencies": [
+        1
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no media/retraction test",
+      "gap": "media, quote, source-id and retraction host tests are absent",
+      "id": 3,
+      "name": "Envelope",
+      "phase": "阶段4",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "candidate proposal plus constrained joint decoding",
+      "dependencies": [],
+      "evidence": "s90_integrated/test_contract.py:21-49 (3 PASS); reports/s90-stage0-four-arm.json:35-44",
+      "gap": "only 3 synthetic rows, external B is the primary route, formal 120x3/40 and natural-dialogue targets are NOT_RUN",
+      "id": 4,
+      "name": "Semantic",
+      "phase": "阶段1",
+      "status": "PARTIAL"
+    },
+    {
+      "algorithm_route": "single-pass context workspace with typed event links",
+      "dependencies": [
+        4,
+        9
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no sanitized CSM entry point",
+      "gap": "real/fiction and temporal workspace behavior is unverified",
+      "id": 5,
+      "name": "CSM",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "versioned focus state with stale-update rejection",
+      "dependencies": [
+        4,
+        7
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no focus transition test",
+      "gap": "topic switch, cancel, correction and expiry are untested",
+      "id": 6,
+      "name": "Attention",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "causal turn window plus identity-scoped long-term intent",
+      "dependencies": [
+        4,
+        6,
+        9
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no context-orchestrator test",
+      "gap": "correction and alias isolation are unverified",
+      "id": 7,
+      "name": "PCO",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "reversible evidence-preserving compression",
+      "dependencies": [
+        7,
+        9
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no compression test",
+      "gap": "compression threshold, restore, revoke and token-cost evidence are absent",
+      "id": 8,
+      "name": "CMS",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "evidence-bound lexical/vector retrieval with versioned writes",
+      "dependencies": [
+        3,
+        4
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no Core runtime test",
+      "gap": "Core implementation is isolated and formal read/write evidence is absent",
+      "id": 9,
+      "name": "Memory Core",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "budgeted graph expansion with refusal threshold",
+      "dependencies": [
+        4,
+        9
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no association benchmark",
+      "gap": "three-way recall/association comparison is absent",
+      "id": 10,
+      "name": "Association",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "local frame evidence with target/source attribution",
+      "dependencies": [
+        4,
+        9
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no emotion behavior test",
+      "gap": "emotion object, irony, quotation and mixed-state evidence are absent",
+      "id": 11,
+      "name": "Emotion",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "single-source mood timeline with repetition suppression",
+      "dependencies": [
+        11,
+        15
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no mood state test",
+      "gap": "evolution and natural-response effects are unverified",
+      "id": 12,
+      "name": "Affect/Mood",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "scoped evidence-backed relation records",
+      "dependencies": [
+        2,
+        9
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no relationship evidence test",
+      "gap": "stable versus temporary relation behavior is unverified",
+      "id": 13,
+      "name": "Relationship",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "stable traits separated from per-turn style controls",
+      "dependencies": [
+        13,
+        17
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no personality blind test",
+      "gap": "long-term stability and blind response evidence are absent",
+      "id": 14,
+      "name": "Personality",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "timezone-aware plan/activity ledger with legal provenance",
+      "dependencies": [
+        9
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no life-state test",
+      "gap": "plan versus completed experience and timezone behavior are unverified",
+      "id": 15,
+      "name": "Life/Livingness",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "permission and capability ledger with failure states",
+      "dependencies": [
+        9,
+        20
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no capability-state test",
+      "gap": "permission, failure and expiry evidence are absent",
+      "id": 16,
+      "name": "Self Model",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "budgeted read-only material assembly with provenance",
+      "dependencies": [
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no assembly/token test",
+      "gap": "actual model request and token comparison are absent",
+      "id": 17,
+      "name": "PAS",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "provider adapter with observable budget/cancel receipts",
+      "dependencies": [
+        16,
+        20
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no provider-host test",
+      "gap": "real provider and billing observation are unavailable",
+      "id": 18,
+      "name": "Gateway",
+      "phase": "阶段4",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "typed intent classifier with preview/execute boundary",
+      "dependencies": [
+        4,
+        16,
+        20
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no behavior-policy test",
+      "gap": "natural behavior-choice blind test is absent",
+      "id": 19,
+      "name": "行为选择",
+      "phase": "阶段2",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "scoped tool call ledger with confirmation and unknown receipt",
+      "dependencies": [
+        16,
+        18
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no tool-runtime test",
+      "gap": "real tool authorization and idempotency are unverified",
+      "id": 20,
+      "name": "Tool Runtime",
+      "phase": "阶段4",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "condition-triggered task queue with completion stop",
+      "dependencies": [
+        6,
+        15,
+        20
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no proactive scheduler test",
+      "gap": "reminder, dedupe and real-result evidence are absent",
+      "id": 21,
+      "name": "Proactive",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "participation/source-separated experience ledger",
+      "dependencies": [
+        16,
+        20
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no experience-log test",
+      "gap": "generated, submitted and delivered states are unverified",
+      "id": 22,
+      "name": "Experience",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "message-segment feedback links with local correction",
+      "dependencies": [
+        22,
+        24
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no feedback-binding test",
+      "gap": "object binding and revoke behavior are absent",
+      "id": 23,
+      "name": "Feedback",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "proposition-level provenance and retraction propagation",
+      "dependencies": [
+        3,
+        9,
+        22
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no proposition evidence test",
+      "gap": "independent versus quoted evidence is unverified",
+      "id": 24,
+      "name": "Evidence",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "error-type classifier tied to receipts and evidence",
+      "dependencies": [
+        22,
+        23,
+        24
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no reflection test",
+      "gap": "error distinctions and no-personality-write guard are absent",
+      "id": 25,
+      "name": "Reflection",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "offline candidate generation in a reality-separated store",
+      "dependencies": [
+        9,
+        24,
+        25
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no background-reflection test",
+      "gap": "counterfactual and dream/reality separation are unverified",
+      "id": 26,
+      "name": "Dreaming",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "reviewed cross-context trait proposals with publish/rollback",
+      "dependencies": [
+        14,
+        23,
+        24,
+        25
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no evolution review test",
+      "gap": "longitudinal review and rollback are absent",
+      "id": 27,
+      "name": "Personality Evolution",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "frozen family holdout with counterexamples and leakage checks",
+      "dependencies": [
+        4
+      ],
+      "evidence": "semantic/encoder.py:24-54; semantic/test_encoder.py:20-60 (blocked by missing spans dependency)",
+      "gap": "no independent frozen semantic gain evidence in this worktree",
+      "id": 28,
+      "name": "Semantic Learning",
+      "phase": "阶段1",
+      "status": "GAP"
+    },
+    {
+      "algorithm_route": "versioned deterministic replay with revoke propagation",
+      "dependencies": [
+        8,
+        9,
+        12,
+        16
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; checks/ is intentionally not executed",
+      "gap": "cross-module replay and no-resend evidence are unavailable",
+      "id": 29,
+      "name": "Replay/Rollback",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "capability registry with grey-release and audit log",
+      "dependencies": [
+        16,
+        18,
+        20
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no governance runtime test",
+      "gap": "observable disable/revoke and safe downgrade are unverified",
+      "id": 30,
+      "name": "治理",
+      "phase": "阶段3",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "provider-isolated capability registry and version resolver",
+      "dependencies": [
+        18,
+        20,
+        30
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; no capability discovery test",
+      "gap": "plugin unload and unauthorized-command checks are absent",
+      "id": 31,
+      "name": "Capability Manager",
+      "phase": "阶段4",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "simulated device contract with emergency stop and handoff",
+      "dependencies": [
+        20,
+        30
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; device adapters isolated",
+      "gap": "only local authorized simulation can provide evidence",
+      "id": 32,
+      "name": "Device Manager",
+      "phase": "阶段6",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "approved-window perception with minimal diffs and retention",
+      "dependencies": [
+        32
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; device adapters isolated",
+      "gap": "no approved device/window simulation evidence is present",
+      "id": 33,
+      "name": "Perception",
+      "phase": "阶段6",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "preview-first plan graph with invalidated confirmations",
+      "dependencies": [
+        19,
+        20,
+        32
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; device adapters isolated",
+      "gap": "plan mutation and stale-confirmation simulation are absent",
+      "id": 34,
+      "name": "Action Planner",
+      "phase": "阶段6",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "receipt verifier with partial/unknown and invariant checks",
+      "dependencies": [
+        20,
+        22,
+        34
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; device adapters isolated",
+      "gap": "real or simulated receipt matrix is unavailable",
+      "id": 35,
+      "name": "Execution Verifier",
+      "phase": "阶段6",
+      "status": "NOT_RUN"
+    },
+    {
+      "algorithm_route": "versioned redacted workflow templates with reauthorization",
+      "dependencies": [
+        31,
+        32,
+        34,
+        35
+      ],
+      "evidence": "S90-MERGE-REPORT.md:60; device adapters isolated",
+      "gap": "device contract and permission reauthorization are unverified",
+      "id": 36,
+      "name": "Skill Learning",
+      "phase": "阶段6",
+      "status": "NOT_RUN"
+    }
+  ],
+  "tests": [
+    {
+      "command": "/usr/local/bin/python -m unittest -v joint88.test_joint88",
+      "exit_code": 1,
+      "failure_summary": "errors=2",
+      "module": "joint88.test_joint88",
+      "output": "test_attribution_source_factuality_lowers_non_asserted_confidence (joint88.test_joint88.Joint88Tests.test_attribution_source_factuality_lowers_non_asserted_confidence) ... ok\ntest_cli_refuses_overwrite_and_writes_schema (joint88.test_joint88.Joint88Tests.test_cli_refuses_overwrite_and_writes_schema) ... ERROR\ntest_fake_objects_augment_contract_and_m88_candidate_selection (joint88.test_joint88.Joint88Tests.test_fake_objects_augment_contract_and_m88_candidate_selection) ... ok\ntest_future_turn_cannot_supply_candidate_or_change_earlier_result (joint88.test_joint88.Joint88Tests.test_future_turn_cannot_supply_candidate_or_change_earlier_result) ... ok\ntest_joint_predicate_recovery_uses_augment_for_both_roles (joint88.test_joint88.Joint88Tests.test_joint_predicate_recovery_uses_augment_for_both_roles) ... ok\ntest_missing_mention88_dependency_is_explicit (joint88.test_joint88.Joint88Tests.test_missing_mention88_dependency_is_explicit) ... ok\ntest_real_mention88_synthetic_smoke (joint88.test_joint88.Joint88Tests.test_real_mention88_synthetic_smoke) ... ERROR\ntest_utf16_spans_with_emoji_are_preserved (joint88.test_joint88.Joint88Tests.test_utf16_spans_with_emoji_are_preserved) ... ok\ntest_zero_evidence_or_low_acceptance_is_rejected (joint88.test_joint88.Joint88Tests.test_zero_evidence_or_low_acceptance_is_rejected) ... ok\n\n======================================================================\nERROR: test_cli_refuses_overwrite_and_writes_schema (joint88.test_joint88.Joint88Tests.test_cli_refuses_overwrite_and_writes_schema)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/workspace/lanes/audit36/joint88/test_joint88.py\", line 290, in test_cli_refuses_overwrite_and_writes_schema\n    with tempfile.TemporaryDirectory(dir=ROOT / \"tmp\" / \"j88\") as td:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/tempfile.py\", line 1009, in __init__\n    self.name = mkdtemp(suffix, prefix, dir)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/tempfile.py\", line 523, in mkdtemp\n    _os.mkdir(file, 0o700)\nFileNotFoundError: [Errno 2] No such file or directory: '/workspace/lanes/audit36/tmp/j88/tmp9kb62mjr'\n\n======================================================================\nERROR: test_real_mention88_synthetic_smoke (joint88.test_joint88.Joint88Tests.test_real_mention88_synthetic_smoke)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/workspace/lanes/audit36/joint88/test_joint88.py\", line 322, in test_real_mention88_synthetic_smoke\n    model = J88.JointModel.load(ROOT / \"link87\" / \"model.json\")\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/lanes/audit36/joint88/run.py\", line 192, in load\n    raise FileNotFoundError(f\"joint88 model missing: {path}\")\nFileNotFoundError: joint88 model missing: /workspace/lanes/audit36/link87/model.json\n\n----------------------------------------------------------------------\nRan 9 tests in 0.107s\n\nFAILED (errors=2)\n",
+      "status": "BLOCKED",
+      "tests_run": 9
+    },
+    {
+      "command": "/usr/local/bin/python -m unittest -v joint89.test_joint89",
+      "exit_code": 1,
+      "failure_summary": "errors=1",
+      "module": "joint89.test_joint89",
+      "output": "test_anaphora_rejection_and_empty_decision (joint89.test_joint89.Joint89Tests.test_anaphora_rejection_and_empty_decision) ... ok\ntest_causality_short_and_long_prefix_identical (joint89.test_joint89.Joint89Tests.test_causality_short_and_long_prefix_identical) ... ok\ntest_cli_run_file_schema_candidates_and_refuse_overwrite (joint89.test_joint89.Joint89Tests.test_cli_run_file_schema_candidates_and_refuse_overwrite) ... ERROR\ntest_current_history_conflict_and_pronoun_history_override (joint89.test_joint89.Joint89Tests.test_current_history_conflict_and_pronoun_history_override) ... ok\ntest_dual_role_joint_selection_avoids_same_span_conflict (joint89.test_joint89.Joint89Tests.test_dual_role_joint_selection_avoids_same_span_conflict) ... ok\ntest_max_24_extra_predicates_and_duplicate_merge (joint89.test_joint89.Joint89Tests.test_max_24_extra_predicates_and_duplicate_merge) ... ok\ntest_missing_pred89_dependency_is_explicit (joint89.test_joint89.Joint89Tests.test_missing_pred89_dependency_is_explicit) ... ok\ntest_predicate_competition_overlap_and_low_prob_empty_decision (joint89.test_joint89.Joint89Tests.test_predicate_competition_overlap_and_low_prob_empty_decision) ... ok\ntest_propose_gets_causal_base_rows_and_only_current_turn_spans (joint89.test_joint89.Joint89Tests.test_propose_gets_causal_base_rows_and_only_current_turn_spans) ... ok\ntest_real_attribution_factuality_and_sidecar (joint89.test_joint89.Joint89Tests.test_real_attribution_factuality_and_sidecar) ... ok\n\n======================================================================\nERROR: test_cli_run_file_schema_candidates_and_refuse_overwrite (joint89.test_joint89.Joint89Tests.test_cli_run_file_schema_candidates_and_refuse_overwrite)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/workspace/lanes/audit36/joint89/test_joint89.py\", line 500, in test_cli_run_file_schema_candidates_and_refuse_overwrite\n    with tempfile.TemporaryDirectory(dir=ROOT / \"tmp\" / \"joint89\") as td:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/tempfile.py\", line 1009, in __init__\n    self.name = mkdtemp(suffix, prefix, dir)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/tempfile.py\", line 523, in mkdtemp\n    _os.mkdir(file, 0o700)\nFileNotFoundError: [Errno 2] No such file or directory: '/workspace/lanes/audit36/tmp/joint89/tmpvrg4_e24'\n\n----------------------------------------------------------------------\nRan 10 tests in 0.048s\n\nFAILED (errors=1)\n",
+      "status": "BLOCKED",
+      "tests_run": 10
+    },
+    {
+      "command": "/usr/local/bin/python -m unittest -v pred89.test_pred89",
+      "exit_code": 1,
+      "failure_summary": "errors=1",
+      "module": "pred89.test_pred89",
+      "output": "setUpClass (pred89.test_pred89.Pred89Tests) ... ERROR\n\n======================================================================\nERROR: setUpClass (pred89.test_pred89.Pred89Tests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/workspace/lanes/audit36/pred89/test_pred89.py\", line 23, in setUpClass\n    cls.model = json.loads((HERE / \"model.json\").read_text(encoding=\"utf-8\"))\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/pathlib.py\", line 1059, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/pathlib.py\", line 1045, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/workspace/lanes/audit36/pred89/model.json'\n\n----------------------------------------------------------------------\nRan 0 tests in 0.025s\n\nFAILED (errors=1)\n",
+      "status": "BLOCKED",
+      "tests_run": 0
+    },
+    {
+      "command": "/usr/local/bin/python -m unittest -v strict86.test_strict86",
+      "exit_code": 0,
+      "failure_summary": "OK",
+      "module": "strict86.test_strict86",
+      "output": "test_actor_and_theme_are_not_swapped (strict86.test_strict86.GoldBindingTests.test_actor_and_theme_are_not_swapped) ... ok\ntest_ambiguous_multiple_actors_or_themes_safely_skipped (strict86.test_strict86.GoldBindingTests.test_ambiguous_multiple_actors_or_themes_safely_skipped) ... ok\ntest_cross_predicate_pairs_are_not_invented (strict86.test_strict86.GoldBindingTests.test_cross_predicate_pairs_are_not_invented) ... ok\ntest_duplicate_identical_triple_is_deduped (strict86.test_strict86.GoldBindingTests.test_duplicate_identical_triple_is_deduped) ... ok\ntest_historical_role_is_skipped_not_cross_bound (strict86.test_strict86.GoldBindingTests.test_historical_role_is_skipped_not_cross_bound) ... ok\ntest_missing_role_safely_skipped_but_no_event_is_empty (strict86.test_strict86.GoldBindingTests.test_missing_role_safely_skipped_but_no_event_is_empty) ... ok\ntest_grouped_folds_keep_dialogues_together_and_deterministic (strict86.test_strict86.GroupFoldTests.test_grouped_folds_keep_dialogues_together_and_deterministic) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.004s\n\nOK\n",
+      "status": "PASS",
+      "tests_run": 7
+    },
+    {
+      "command": "/usr/local/bin/python -m unittest -v s90_integrated.test_contract",
+      "exit_code": 0,
+      "failure_summary": "OK",
+      "module": "s90_integrated.test_contract",
+      "output": "test_external_b_adapter_preserves_original_span_and_roles (s90_integrated.test_contract.S90ContractTests.test_external_b_adapter_preserves_original_span_and_roles) ... ok\ntest_integrated_route_keeps_primary_once_and_records_missing_shadows (s90_integrated.test_contract.S90ContractTests.test_integrated_route_keeps_primary_once_and_records_missing_shadows) ... ok\ntest_utf16_span_contract (s90_integrated.test_contract.S90ContractTests.test_utf16_span_contract) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.070s\n\nOK\n",
+      "status": "PASS",
+      "tests_run": 3
+    },
+    {
+      "command": "/usr/local/bin/python -m unittest -v semantic.test_encoder",
+      "exit_code": 1,
+      "failure_summary": "errors=1",
+      "module": "semantic.test_encoder",
+      "output": "test_encoder (unittest.loader._FailedTest.test_encoder) ... ERROR\n\n======================================================================\nERROR: test_encoder (unittest.loader._FailedTest.test_encoder)\n----------------------------------------------------------------------\nImportError: Failed to import test module: test_encoder\nTraceback (most recent call last):\n  File \"/usr/lib/python3.11/unittest/loader.py\", line 154, in loadTestsFromName\n    module = __import__(module_name)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/lanes/audit36/semantic/test_encoder.py\", line 17, in <module>\n    from spans.pool75 import propose\nModuleNotFoundError: No module named 'spans'\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (errors=1)\n",
+      "status": "BLOCKED",
+      "tests_run": 1
+    },
+    {
+      "command": "/usr/local/bin/python -m unittest -v baselines.s89_b.test_s89",
+      "exit_code": 0,
+      "failure_summary": "OK",
+      "module": "baselines.s89_b.test_s89",
+      "output": "test_alias_reset_and_correction (baselines.s89_b.test_s89.ContractTests.test_alias_reset_and_correction) ... ok\ntest_attribution_gate (baselines.s89_b.test_s89.ContractTests.test_attribution_gate) ... ok\ntest_causal_spans (baselines.s89_b.test_s89.ContractTests.test_causal_spans) ... ok\ntest_metrics_include_missing_and_spurious (baselines.s89_b.test_s89.ContractTests.test_metrics_include_missing_and_spurious) ... ok\ntest_utf16_and_ellipsis (baselines.s89_b.test_s89.ContractTests.test_utf16_and_ellipsis) ... ok\ntest_validation (baselines.s89_b.test_s89.ContractTests.test_validation) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.057s\n\nOK\n",
+      "status": "PASS",
+      "tests_run": 6
+    }
+  ],
+  "versions": {
+    "head": "c9d59eb",
+    "recent_commits": [
+      "c9d59eb audit36: add reproducible R7 capability matrix",
+      "3652648 chore(s90): isolate licensed source/ outside dev tree; pre-create s90_lanes namespace",
+      "60b7b8e docs: freeze multi-lane interface contracts and ownership",
+      "042a591 docs: report S90 stage0 merge evidence and regression status",
+      "93087ca S90 stage0: integrate external B behind common shadow decoder"
+    ],
+    "tags": [
+      "s90-local-s89-frozen-6395d25",
+      "s90-stage0-final-042a591",
+      "s90-stage0-integrated-93087ca"
+    ]
+  }
+}

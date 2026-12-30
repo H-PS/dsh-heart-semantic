@@ -1,0 +1,68 @@
+theater	散场以后呢？|我昨晚在剧院门口等朋友。	等 A actor=我 time=昨晚 location=剧院门口 theme=朋友
+pie	船上冷不冷？|🌊老周给大家分了热馅饼。	分 A actor=老周 recipient=大家 theme=热馅饼
+blender	你怎么弄的？|我用搅拌机把香蕉打成糊。	打 A actor=我 instrument=搅拌机 theme=香蕉 result=糊
+errand	明天谁跑腿？|小乔下午把合同送到公司。	送 P actor=小乔 time=下午 theme=合同 location=公司
+fare	票款怎么处理？|乘务员退给我二十块钱。	退给 A actor=乘务员 recipient=我 theme=二十块钱
+sell	车还在吗？|我哥把那辆旧车卖给了邻居。	卖 A actor=我哥 theme=那辆旧车 recipient=邻居
+grill	味道不错吧！|厨师在阳台用炭炉烤鱼。	烤 A actor=厨师 location=阳台 instrument=炭炉 theme=鱼
+parcelbox	柜门开着呢。|快递被室友拿走了。	拿走 A actor=室友 theme=快递
+tent	你们还露营吗？|帐篷昨晚被大风吹破了。	吹 A actor=大风 theme=帐篷 time=昨晚 result=破
+stone	小路修好啦？|工人把石头砸成了碎块。	砸 A actor=工人 theme=石头 result=碎块
+bill	那谁去结账？|我请小赵付账。	请 A actor=我 recipient=小赵	付账 A actor=小赵
+call	还要等谁？|班长让志愿者联系司机。	让 A actor=班长 recipient=志愿者	联系 A actor=志愿者 theme=司机
+dessert	有剩下的吗？|甜点我们都吃完了。	吃完 A actor=我们 theme=甜点
+schedule	排班交了？|周末的班我已经调好了。	调好 A actor=我 theme=周末的班
+purple	头发怎么了？|她把头发染成了紫色。	染 A actor=她 theme=头发 result=紫色
+camera2	入场要啥？|我用手机出示了电子票。	出示 A actor=我 instrument=手机 theme=电子票
+toddler	谁哭了？|小孩因为打针哭得满脸通红。	哭 A actor=小孩 cause=打针 result=满脸通红
+shortcut	车呢？|由于堵车，我今天坐地铁去医院。	去 A cause=堵车 actor=我 time=今天 instrument=地铁 location=医院
+board	有人捡到卡吗？|公告栏上贴着一张招领启事。	贴着 A location=公告栏上 theme=一张招领启事
+puppy	好像有声音。|沙发底下藏着两只小狗。	藏着 A location=沙发底下 theme=两只小狗
+gate	看清了吗？|校门外有个卖花的摊子。	有 A location=校门外 theme=个卖花的摊子
+soup	路上有啥吃的？|奶奶给我装了一壶汤。	装 A actor=奶奶 recipient=我 theme=一壶汤
+taxi	怎么过去的？|我们昨天下午打车去了码头。	去 A actor=我们 time=昨天下午 instrument=打车 location=码头
+credit	还差多少？|小夏借我五十块。	借 A actor=小夏 recipient=我 theme=五十块
+report	你发群里啦？|我把报告发给了组长。	发 A actor=我 theme=报告 recipient=组长
+lost	咋这么急？|因为错过末班车，小米特别焦虑。	焦虑 A cause=错过末班车 experiencer=小米
+fear	山上好玩吗？|我有点害怕吊桥。	害怕 A experiencer=我 theme=吊桥
+relax	开完会啦？|大家终于放心了。	放心 A experiencer=大家
+crush	对这件衣服呢？|我妹妹不喜欢这个颜色。	喜欢 N experiencer=我妹妹 theme=这个颜色
+quake	刚才发生什么了？|我因为巨响很紧张。	紧张 A experiencer=我 cause=巨响
+smell	风大了。|小林在厨房闻到了焦味。	闻到 A experiencer=小林 location=厨房 theme=焦味
+strike	面试安排好了吗？|由于罢工，公司推迟了面试。	推迟 A cause=罢工 actor=公司 theme=面试
+weather	今天的球赛呢？|因为暴雨，学校没有举办比赛。	举办 N actor=学校 cause=暴雨 theme=比赛
+gossip	谁想听啊？|小田说：“我讨厌闲话。”	讨厌 Q experiencer=我 theme=闲话
+quote	当时怎么说的？|原话是“我没碰那个箱子”。	碰 QN actor=我 theme=那个箱子
+change	你也别急。|要是明天我换了工作呢？	换 H actor=我 time=明天 theme=工作
+race	担心也没用。|如果哥哥没拿到奖牌呢？	拿到 HN actor=哥哥 theme=奖牌
+repairlamp	灯还闪吗？|他说他昨天修了台灯。	修 Q actor=他@2 time=昨天 theme=台灯
+decision	空调还要留着吗？|我还没决定。	决定 N actor=我
+address	快递地址改了？|假如她把包裹寄到旧址呢？	寄 H actor=她 theme=包裹 location=旧址
+drinks	老高买了柠檬茶。|他在路上喝完了。	喝完 A actor=0:老高 location=路上 theme=0:柠檬茶
+helmet	那顶头盔呢？|我拿给教练了。	拿 A actor=我 recipient=教练 theme=0:那顶头盔
+wine	小刘带了一瓶红酒。|大家没喝。|她后来收起来了。	收起来 A actor=0:小刘 theme=0:一瓶红酒
+mouse	你找到无线鼠标了吗？|我今天找到了。	找到 A actor=我 time=今天 theme=0:无线鼠标
+watch	姐姐捡到一块表。|她把它交给了警察。	交 A actor=0:姐姐 theme=0:一块表 recipient=警察
+ferry	周六咱们去海岛。|我不去。	去 N actor=我 location=0:海岛
+maps	手机里有离线地图。|我用它找到了旅店。	找到 A actor=我 instrument=0:离线地图 theme=旅店
+teacher	你见过新老师吗？|我给他写了信。	写 A actor=我 recipient=0:新老师 theme=信
+kitten	小安领养了奶猫。|难怪。|她特别喜欢它。	喜欢 A experiencer=0:小安 theme=0:奶猫
+skate	谁买了冰鞋？|阿宝买了一双。|他周日试穿了。	试穿 A actor=1:阿宝 time=周日 theme=0:冰鞋
+fan	扇子找到了吗？|找到了。|我送给奶奶了。	送给 A actor=我 theme=0:扇子 recipient=奶奶
+invoice	你的发票呢？|还在包里。|我昨天没带。	带 N actor=我 time=昨天 theme=0:你的发票
+chat	小林买了蓝莓。|小刘买了酸奶。|他把它放进冰箱了。	放 A actor=1:小刘 theme=1:酸奶 location=冰箱
+quilt	这床被子呢？|我昨晚晒过了。	晒 A actor=我 time=昨晚 theme=0:这床被子
+drama	你看过《回声》吗？|我没看过它。	看 N actor=我 theme=0:《回声》
+canopy	修好雨棚没？|师傅刚拆了它。	拆 A actor=师傅 theme=0:雨棚
+chopsticks	我拿了双筷子。|你用它夹菜吧。	夹 P actor=你 instrument=0:双筷子 theme=菜
+plumber	水管工到了。|你接待下。|我给他倒了茶。	倒 A actor=我 recipient=0:水管工 theme=茶
+ship	他们打算去哪？|先去青岛，然后坐船去大连。	去@1 P location=青岛	去@2 P instrument=船 location=大连
+badminton	你们周五干嘛？|我去球馆，老宋在家看直播。	去 P actor=我 location=球馆	看 P actor=老宋 location=家 theme=直播
+pump	谁负责打气？|我用气筒打气，姐姐修轮胎。	打气 A actor=我 instrument=气筒	修 A actor=姐姐 theme=轮胎
+tools	够得着吗？|我拿长杆把帽子挑了下来。	挑 A actor=我 instrument=长杆 theme=帽子 result=下来
+timecode	什么时间见？|我们周三下午三点在北门集合。	集合 P actor=我们 time=周三下午三点 location=北门
+breakfast	今天来得真早。|我六点半就到办公室了。	到 A actor=我 time=六点半 location=办公室
+school	明天有活动。|别担心，我会带孩子去学校。	带 P actor=我 theme=孩子 location=学校
+design	改完稿了吗？|🖍️我用 3D 笔画了一座小楼。	画 A actor=我 instrument=3D_笔 theme=一座小楼
+pause	喂，在吗？|……
+agreement	就是这个意思吧？|嗯嗯。

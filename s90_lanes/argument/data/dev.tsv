@@ -1,0 +1,16 @@
+postcard	今天信箱满了。|小北寄给我一张明信片。	寄给 A actor=小北 recipient=我 theme=一张明信片
+repairday	车在哪修的？|昨天师傅在车库用胶水粘了车灯。	粘 A actor=师傅 time=昨天 location=车库 instrument=胶水 theme=车灯
+assignment	作业交了吗？|我让同桌帮忙带作业。	让 A actor=我 recipient=同桌	带 A actor=同桌 theme=作业
+ceramic	那块瓷砖呢？|它被工人敲成了两半。	敲 A theme=0:那块瓷砖 actor=工人 result=两半
+badge	她留下什么了？|柜台上有一枚徽章。	有 A location=柜台上 theme=一枚徽章
+candy	抽奖了吗？|糖果我已经分给小朋友了。	分 A theme=糖果 actor=我 recipient=小朋友
+keys	老吴丢了钥匙。|我知道。|他今天找到了。	找到 A actor=0:老吴 theme=0:钥匙 time=今天
+station	下一站呢？|我们晚上去东站。	去 P actor=我们 time=晚上 location=东站
+outage	怎么不玩了？|因为停电，我们关了电脑。	关 A cause=停电 actor=我们 theme=电脑
+cold	别担心。|她因为感冒很难受。	难受 A cause=感冒 experiencer=她
+guide	手册找到了。|我已经看过了。	看 A actor=我 theme=0:手册
+bowl	晚饭有汤。|我没有喝。	喝 N actor=我 theme=0:汤
+camera	小刚带了摄像机。|他用它录了视频。	录 A actor=0:小刚 instrument=0:摄像机 theme=视频
+flowers	谁有空？|明早我把花送到前台。	送 P actor=我 time=明早 theme=花 location=前台
+mood	考完啦？|我特别开心！	开心 A experiencer=我
+mall	小白去商场了。|你也去吗？	去 U actor=你 location=0:商场

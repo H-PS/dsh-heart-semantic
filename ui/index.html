@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HEART · 本地观察台</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <aside>
+    <div class="brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34C16 30 4 22 4 13a8 8 0 0 1 16-1 8 8 0 0 1 16 1c0 9-12 17-16 21Z"/><path d="M2 19h10l4-6 6 13 4-7h12"/></svg>
+      HEART <small>R7</small>
+    </div>
+    <p class="eyebrow">本地观察台</p>
+    <nav aria-label="工作区">
+      <button data-tab="modules"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>模块状态</button>
+      <button data-tab="graph"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="19" cy="12" r="3"/><path d="m9 7 7 4M6 9v7m3 2 7-5"/></svg>记忆连接</button>
+      <button data-tab="personality"><svg viewBox="0 0 24 24"><path d="M4 19h4v-6h5V8h7M16 4l4 4-4 4"/></svg>人格演变</button>
+      <button data-tab="life"><svg viewBox="0 0 24 24"><path d="M2 13h5l4-10 4 18 3-8h4"/></svg>心情与生活</button>
+      <button data-tab="audit"><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4"/></svg>审计与参数</button>
+    </nav>
+    <div class="scope"><b>仅本机 · S90</b><span>不连接模型或设备</span></div>
+  </aside>
+  <main>
+    <header><span id="status" role="status">读取本地数据中…</span><button id="refresh">刷新数据</button></header>
+    <div id="alert" role="alert" hidden></div>
+    <section id="modules" hidden>
+      <h1>模块状态</h1>
+      <p>按验收证据查看 36 项能力。宿主实时运行状态尚未接入。</p>
+      <div class="summary card">
+        <div class="between"><h2>证据分布</h2><small id="digest"></small></div>
+        <div id="meter" aria-hidden="true"></div>
+        <div class="row" id="counts"></div>
+      </div>
+      <div class="between filters">
+        <label>查找模块 <input id="search" type="search" placeholder="输入编号或名称"></label>
+        <label>证据状态 <select id="filter"><option value="">全部状态</option></select></label>
+      </div>
+      <div class="card table">
+        <div class="module heading"><span>编号</span><span>模块</span><span>证据状态</span><span>核验提交</span><span></span></div>
+        <div id="rows"></div>
+      </div>
+    </section>
+    <section id="graph" hidden>
+      <h1>记忆连接</h1>
+      <p id="graph-source"></p>
+      <div class="card">
+        <div class="between"><h2>向量投影</h2><small id="graph-count"></small></div>
+        <div id="map"></div>
+        <div id="nodes"></div>
+        <output id="links"></output>
+      </div>
+      <form class="card" id="write" hidden>
+        <h2>写入隔离工作区</h2>
+        <p>仅计算本地词项特征，关闭服务即清除。请使用脱敏短句，勿输入私人信息。</p>
+        <label>短句 <input maxlength="512" id="text" autocomplete="off" required></label>
+        <button class="primary">写入</button>
+      </form>
+    </section>
+    <section id="personality" hidden>
+      <h1>人格演变</h1>
+      <p>按记录时间展示候选、审阅、发布和回滚。短期语气选择不会计作发版。</p>
+      <div class="card" id="history"></div>
+    </section>
+    <section id="life" hidden>
+      <h1>心情与生活</h1>
+      <p>只显示经过授权的成对记录，隐去原文。数值沿用来源时间与当时的心情强度。</p>
+      <div class="card" id="pairs"></div>
+    </section>
+    <section id="audit" hidden>
+      <h1>审计与参数</h1>
+      <p>记录本进程最近 256 次节点查询、写入、撤销与阈值变更。未接入生产 Core 日志。</p>
+      <form class="card" id="settings">
+        <h2>连接筛选</h2>
+        <p id="parameter-note"></p>
+        <label>余弦相似度下限（%） <input id="threshold" type="number" min="1" max="100" required></label>
+        <button class="primary">保存参数</button>
+      </form>
+      <div class="card"><h2>操作记录</h2><div id="journal"></div></div>
+    </section>
+  </main>
+</body>
+</html>
